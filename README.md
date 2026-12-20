@@ -1,1 +1,1 @@
-# private-llm-inference-vpc
+# sagemaker-private-llm-inference-vpc
